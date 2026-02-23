@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+   <!-- HEADER -->
+
+
+   <header class="header">
+    <div class="nav container">
+        <h1 class="logo">My brand</h1>
+        <button class="menuBtn" id="menuBtn">☰</button>
+        <nav class="nav-item" id="nav-item">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+
+ <!-- SIGN UP FORM -->
+    
+ <section class="hero">
+    <div class="container">
+        <form action="mailto:samsonadeleke93@gmail.com" method="post" enctype="text/plain" class="sign-up-form">
+            <h3>Subscribe to our channel.</h3>
+            <label for="name">Name (required):</label>
+            <input type="text" name="name" id="name" required>
+            <label for="email">Email (required):</label>
+            <input type="email" name="email" id="email" required>
+            <div class="password-field">
+                <label for="password">Create password:</label>
+                <div class="password-container">
+                    <input type="password" name="password" 
+                           pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" 
+                           title="must contain uppercase, lowercase, number and 8+ characters" 
+                           id="password"  
+                           placeholder="Enter your password here...." required>
+                    <button class="togglebtn" type="button" onclick="togglepassword()">👁</button>
+                </div>
+                <label for="confirmPassword">Confirm password:</label>
+                <div class="password-container">
+                    <input type="password"
+                           name="confirmPassword" 
+                           pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" 
+                           title="must contain uppercase, lowercase, number and 8+ characters" 
+                           id="confirmpassword" 
+                           placeholder="Enter your password here...." required>
+                     <button class="togglebtn"  type="button" onclick="toggleconfirmpassword()">👁</button>
+                </div>
+            </div>
+            <button type="submit"  class="btn-primary">sign me up!</button>  
+        </form>
+     </div>
+ </section>
+
+  <!-- FOOTER -->
+
+  <footer class="footer" >
+    <div class="footer-container">
+        <p>&copy; 2026 My Adeleke samson. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
